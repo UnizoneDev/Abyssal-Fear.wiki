@@ -4,8 +4,8 @@ This is an open-source Serious Engine 1 survival horror game about the nine circ
 
 ## New engine features
 * Config file parser (currently only for enemies, moving brushes, and lights)
-* Loading screens (WIP)
-* Fixes to skeletal animated models in regards to precaching, fog, haze, and texture wrapping.
+* Loading screens (only a generic one for now)
+* Fixes to skeletal animated models in regards to rendering, precaching, fog, haze, and texture wrapping.
 
 ## New editor entities
 * CustomFire (flames that can have their looks and functions changed)
@@ -31,6 +31,6 @@ This is an open-source Serious Engine 1 survival horror game about the nine circ
 
 ## New entity features
 * Enemy AI (moving while attacking, strafing, backpedaling, jumping, blocking melee attacks, and crouching)
-* Player Character (weapon limits, changed movement mechanics, puzzle items)
+* Player Character (weapon limits, changed movement mechanics, puzzle items, and inventory items)
 * Weapons (reloading, holstering, and dropping weapons)
 * Senses (in addition to sight and sound, there is smell which is used for wildlife NPCs)
